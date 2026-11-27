@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#1f5f45"/>
+    </marker>
+  </defs>
+  <rect width="900" height="400" rx="18" fill="#fbf8f1"/>
+  <text x="450" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#24302b">Make a .env file next to each .env.example</text>
+
+  <!-- Folder tree -->
+  <rect x="30" y="60" width="300" height="300" rx="14" fill="#ffffff" stroke="#c9c3b5" stroke-width="2"/>
+  <text x="50" y="92" font-size="16" font-weight="700" fill="#24302b">Kindred</text>
+  <text x="70" y="124" font-size="15" fill="#1f5f45" font-weight="700">kindred-client</text>
+  <text x="96" y="152" font-size="14" fill="#5b6660">.env.example</text>
+  <rect x="88" y="162" width="160" height="28" rx="6" fill="#e6f0ea"/>
+  <text x="96" y="182" font-size="14" fill="#1f5f45" font-weight="700">.env   (you create)</text>
+  <text x="96" y="210" font-size="14" fill="#5b6660">package.json, src ...</text>
+  <text x="70" y="248" font-size="15" fill="#b4472f" font-weight="700">kindred-server</text>
+  <text x="96" y="276" font-size="14" fill="#5b6660">.env.example</text>
+  <rect x="88" y="286" width="160" height="28" rx="6" fill="#fdece7"/>
+  <text x="96" y="306" font-size="14" fill="#b4472f" font-weight="700">.env   (you create)</text>
+  <text x="96" y="334" font-size="14" fill="#5b6660">package.json, src ...</text>
+
+  <!-- Steps -->
+  <rect x="380" y="60" width="490" height="300" rx="14" fill="#ffffff" stroke="#c9c3b5" stroke-width="2"/>
+  <circle cx="414" cy="100" r="16" fill="#1f5f45"/><text x="414" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+  <text x="442" y="96" font-size="15" font-weight="700" fill="#24302b">Copy the template</text>
+  <rect x="442" y="106" width="410" height="30" rx="6" fill="#1d2622"/>
+  <text x="454" y="126" font-size="14" fill="#d9f2e3" font-family="Consolas, monospace">Copy-Item ".env.example" ".env"</text>
+
+  <circle cx="414" cy="172" r="16" fill="#1f5f45"/><text x="414" y="178" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+  <text x="442" y="168" font-size="15" font-weight="700" fill="#24302b">Open .env in VS Code</text>
+  <text x="442" y="190" font-size="13" fill="#5b6660">Replace the example values with YOUR values</text>
+
+  <circle cx="414" cy="234" r="16" fill="#1f5f45"/><text x="414" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+  <text x="442" y="230" font-size="15" font-weight="700" fill="#24302b">Save with Ctrl + S</text>
+  <text x="442" y="252" font-size="13" fill="#5b6660">The name must be exactly .env (not .env.txt)</text>
+
+  <circle cx="414" cy="296" r="16" fill="#e0705a"/><text x="414" y="302" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text>
+  <text x="442" y="292" font-size="15" font-weight="700" fill="#24302b">Repeat in the other folder</text>
+  <text x="442" y="314" font-size="13" fill="#5b6660">MONGODB_URI, MONGODB_DB_NAME and BETTER_AUTH_URL</text>
+  <text x="442" y="332" font-size="13" fill="#5b6660">must be identical in both files</text>
+
+  <path d="M250 176 C300 176 320 120 380 120" stroke="#1f5f45" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
+  <text x="450" y="388" text-anchor="middle" font-size="13" fill="#5b6660">.env files hold your secrets. They are ignored by Git and must never be uploaded or shared.</text>
+</svg>

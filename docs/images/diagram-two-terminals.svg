@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="380" rx="18" fill="#fbf8f1"/>
+  <text x="450" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#24302b">Run the backend and the frontend in two terminals</text>
+
+  <!-- VS Code window -->
+  <rect x="30" y="56" width="840" height="300" rx="12" fill="#1e1e1e"/>
+  <rect x="30" y="56" width="840" height="30" rx="12" fill="#2d2d2d"/>
+  <circle cx="52" cy="71" r="6" fill="#ff5f56"/><circle cx="72" cy="71" r="6" fill="#ffbd2e"/><circle cx="92" cy="71" r="6" fill="#27c93f"/>
+  <text x="450" y="76" text-anchor="middle" font-size="13" fill="#cccccc">Kindred - Visual Studio Code</text>
+  <rect x="30" y="86" width="840" height="26" fill="#252526"/>
+  <text x="46" y="104" font-size="12" fill="#ffffff">TERMINAL</text>
+  <text x="130" y="104" font-size="12" fill="#8a8a8a">PROBLEMS   OUTPUT</text>
+  <text x="735" y="104" font-size="13" fill="#cccccc">+  v  [split]</text>
+
+  <!-- left terminal -->
+  <rect x="40" y="120" width="405" height="226" fill="#181818"/>
+  <rect x="40" y="120" width="405" height="24" fill="#3a2a26"/>
+  <text x="52" y="137" font-size="12" font-weight="700" fill="#f3b3a5">Terminal 1 - BACKEND (start first)</text>
+  <g font-family="Consolas, monospace" font-size="12.5">
+    <text x="52" y="166" fill="#9cdcfe">PS C:\Kindred&gt; cd kindred-server</text>
+    <text x="52" y="186" fill="#9cdcfe">PS C:\Kindred\kindred-server&gt; npm run dev</text>
+    <text x="52" y="214" fill="#d4d4d4">[kindred-server] Connecting to MongoDB</text>
+    <text x="52" y="232" fill="#d4d4d4">database "kindred"...</text>
+    <text x="52" y="252" fill="#6ee7a8">[kindred-server] MongoDB connected and</text>
+    <text x="52" y="270" fill="#6ee7a8">indexes are ready.</text>
+    <text x="52" y="290" fill="#6ee7a8">[kindred-server] API running on</text>
+    <text x="52" y="308" fill="#6ee7a8">http://localhost:5000</text>
+    <text x="52" y="334" fill="#8a8a8a">(leave this window open)</text>
+  </g>
+
+  <!-- right terminal -->
+  <rect x="455" y="120" width="405" height="226" fill="#181818"/>
+  <rect x="455" y="120" width="405" height="24" fill="#22362c"/>
+  <text x="467" y="137" font-size="12" font-weight="700" fill="#a7e3c2">Terminal 2 - FRONTEND</text>
+  <g font-family="Consolas, monospace" font-size="12.5">
+    <text x="467" y="166" fill="#9cdcfe">PS C:\Kindred&gt; cd kindred-client</text>
+    <text x="467" y="186" fill="#9cdcfe">PS C:\Kindred\kindred-client&gt; npm run dev</text>
+    <text x="467" y="214" fill="#d4d4d4">  Next.js 16.4.6 (Turbopack)</text>
+    <text x="467" y="232" fill="#d4d4d4">  - Local:  http://localhost:3000</text>
+    <text x="467" y="252" fill="#d4d4d4">  - Environments: .env</text>
+    <text x="467" y="272" fill="#6ee7a8">  Ready in 1.8s</text>
+    <text x="467" y="308" fill="#ffd27a">Now open http://localhost:3000</text>
+    <text x="467" y="334" fill="#8a8a8a">(leave this window open)</text>
+  </g>
+</svg>

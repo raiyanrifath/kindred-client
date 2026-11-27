@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#1f5f45"/>
+    </marker>
+  </defs>
+  <rect width="900" height="430" rx="18" fill="#fbf8f1"/>
+  <text x="450" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#24302b">How the parts of Kindred work together</text>
+
+  <!-- Browser -->
+  <rect x="30" y="160" width="190" height="110" rx="14" fill="#ffffff" stroke="#c9c3b5" stroke-width="2"/>
+  <text x="125" y="200" text-anchor="middle" font-size="17" font-weight="700" fill="#24302b">Your browser</text>
+  <text x="125" y="225" text-anchor="middle" font-size="13" fill="#5b6660">Chrome / Edge</text>
+  <text x="125" y="245" text-anchor="middle" font-size="13" fill="#5b6660">http://localhost:3000</text>
+
+  <!-- Frontend -->
+  <rect x="320" y="70" width="260" height="130" rx="14" fill="#e6f0ea" stroke="#1f5f45" stroke-width="2"/>
+  <text x="450" y="102" text-anchor="middle" font-size="17" font-weight="700" fill="#1f5f45">kindred-client (frontend)</text>
+  <text x="450" y="126" text-anchor="middle" font-size="13" fill="#24302b">Next.js website, port 3000</text>
+  <text x="450" y="148" text-anchor="middle" font-size="13" fill="#24302b">+ Better Auth: login, sessions,</text>
+  <text x="450" y="168" text-anchor="middle" font-size="13" fill="#24302b">GitHub login, issues JWT tokens</text>
+  <text x="450" y="188" text-anchor="middle" font-size="12" fill="#5b6660">settings: kindred-client\.env</text>
+
+  <!-- Backend -->
+  <rect x="320" y="240" width="260" height="130" rx="14" fill="#fdece7" stroke="#e0705a" stroke-width="2"/>
+  <text x="450" y="272" text-anchor="middle" font-size="17" font-weight="700" fill="#b4472f">kindred-server (backend)</text>
+  <text x="450" y="296" text-anchor="middle" font-size="13" fill="#24302b">Express API, port 5000</text>
+  <text x="450" y="318" text-anchor="middle" font-size="13" fill="#24302b">events, joining, profile</text>
+  <text x="450" y="338" text-anchor="middle" font-size="13" fill="#24302b">checks the JWT on every private call</text>
+  <text x="450" y="358" text-anchor="middle" font-size="12" fill="#5b6660">settings: kindred-server\.env</text>
+
+  <!-- Database -->
+  <ellipse cx="770" cy="150" rx="95" ry="22" fill="#24302b"/>
+  <rect x="675" y="150" width="190" height="140" fill="#24302b"/>
+  <ellipse cx="770" cy="290" rx="95" ry="22" fill="#33413a"/>
+  <text x="770" y="196" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">MongoDB Atlas</text>
+  <text x="770" y="220" text-anchor="middle" font-size="13" fill="#cfe3d7">your own free database</text>
+  <text x="770" y="246" text-anchor="middle" font-size="12" fill="#cfe3d7">user, session, account, jwks</text>
+  <text x="770" y="266" text-anchor="middle" font-size="12" fill="#cfe3d7">events, joinedEvents</text>
+
+  <!-- Arrows -->
+  <path d="M222 190 L316 150" stroke="#1f5f45" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <text x="232" y="146" font-size="12" fill="#1f5f45">pages + login</text>
+  <path d="M222 245 L316 290" stroke="#1f5f45" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <text x="196" y="305" font-size="12" fill="#1f5f45">API calls + JWT token</text>
+  <path d="M582 135 L672 170" stroke="#1f5f45" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M582 305 L672 260" stroke="#1f5f45" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <path d="M450 236 L450 204" stroke="#e0705a" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#a)"/>
+  <text x="462" y="226" font-size="12" fill="#b4472f">downloads public keys (JWKS)</text>
+
+  <text x="450" y="408" text-anchor="middle" font-size="13" fill="#5b6660">Both programs must be running at the same time, in two separate terminals, and use the SAME database.</text>
+</svg>
